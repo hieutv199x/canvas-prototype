@@ -1,0 +1,5 @@
+export const ICON={select:'M5 3l13 7.5-5.5 1.6L10.6 18z',frame:'M8 3v18M16 3v18M3 8h18M3 16h18',rect:'M4 6h16v12H4z',ellipse:'M4 12a8 7 0 1 0 16 0a8 7 0 1 0-16 0',text:'M5 6V4h14v2M12 4v16M9 20h6',hand:'M7 11V6a1.5 1.5 0 0 1 3 0v5V4.5a1.5 1.5 0 0 1 3 0V11V6a1.5 1.5 0 0 1 3 0v7a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-3l-2-4a1.5 1.5 0 0 1 2.5-1.5L7 13',
+ undo:'M9 14L4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3',redo:'M15 14l5-5-5-5M20 9H10a6 6 0 0 0 0 12h3',play:'M7 5v14l11-7z',eye:'M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12zM12 9.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z',eyeoff:'M3 3l18 18M10.6 6.1A10 10 0 0 1 12 6c6.5 0 10 6 10 6a17 17 0 0 1-3 3.6M6.5 7.6A17 17 0 0 0 2 12s3.5 6 10 6a10 10 0 0 0 4.4-1',
+ l:'M4 3v18M8 6h11v4H8zM8 14h6v4H8z',c:'M12 3v18M6 6h12v4H6zM8 14h8v4H8z',r:'M20 3v18M5 6h11v4H5zM10 14h6v4h-6z',t:'M3 4h18M6 8h4v11H6zM14 8h4v6h-4z',m:'M3 12h18M6 6h4v12H6zM14 8h4v8h-4z',b:'M3 20h18M6 5h4v11H6zM14 10h4v6h-4z'};
+
+export const Ic=({d,s=18,f})=><svg width={s} height={s} viewBox="0 0 24 24" fill={f?'currentColor':'none'} stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={d}/></svg>;
